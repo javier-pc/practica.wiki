@@ -1,7 +1,9 @@
 <!DOCTYPE HTML>
 <html>
 <head>
-<title> Página Web Examen </title>
+
+ Página Web Examen 
+
 <meta charset="utf-8">
 
 <meta name="keywords" content="hacking, redada informaticos, Guardia Civil Detiene informaticos"/>
