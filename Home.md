@@ -23,7 +23,7 @@
 
 
 ## ![imagen registro](https://nuevecuatrouno.com/wp-content/uploads/2016/07/efectos_registro_tomelloso.jpg)
-## # ### # 
+##
 <div class="texto">
 <p>Tienen un malware demoniaco que les domina la mente </p>
 </div>
